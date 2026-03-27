@@ -1,0 +1,7 @@
+{
+    "uuid": "b4-gnome@alhnesn",
+    "name": "B4",
+    "description": "Quick Settings toggle to control the B4 DPI bypass service. Start, stop, and restart directly from the system menu.",
+    "shell-version": ["49"],
+    "url": "https://github.com/alhnesn/b4-gnome"
+}
