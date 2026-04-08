@@ -6,12 +6,12 @@ A GNOME Shell extension that adds a Quick Settings toggle for [B4](https://githu
 
 - **Quick Settings toggle** to start/stop the B4 service
 - **Restart** from the dropdown menu
-- **Open Web UI** to configure B4 directly from the dropdown menu (greyed out when service is stopped)
+- **Open Web UI** to configure B4 (greyed out when service is stopped)
 - **Status polling** via systemd service status
 
 ## Requirements
 
-- GNOME 49
+- GNOME 49 or 50
 - [B4](https://github.com/DanielLavrushin/b4) installed and configured
 
 ## Installation
